@@ -1,4 +1,4 @@
-# Olá! 👋 Seja bem-vindo(a) ao meu GitHub!
+# projeto: apresentação pessoal e profissional
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas** e também curso **Educação Física**. Apaixonado por tecnologia, estou em transição de carreira, buscando crescer e me desenvolver na área de TI.
 
